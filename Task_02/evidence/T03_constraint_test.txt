@@ -1,0 +1,24 @@
+SWYNEX TECHNOLOGIES
+TASK 02 - VALIDATION EVIDENCE
+
+Test ID: T03
+Test Case: Unknown Reset Diagnostic
+
+Input Conditions:
+Reset   = X
+Enable  = 1
+Input A = 1
+Input B = 1
+
+Observed Output:
+X
+
+Verification Status:
+NOT SPECIFIED
+
+Simulation Tool:
+Icarus Verilog
+
+Note:
+Unknown reset propagation was tested as a four-state simulation diagnostic.
+The supplied specification does not define constraint-violation behavior.

@@ -1,0 +1,4 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,simulation_results.txt
+T02,Missing or empty input,Not specified,X,NOT SPECIFIED,T02_missing_input.txt
+T03,Unknown reset diagnostic,Not specified,X,NOT SPECIFIED,T03_constraint_test.txt

@@ -1,0 +1,26 @@
+﻿SWYNEX TECHNOLOGIES
+TASK 02 - VALIDATION EVIDENCE
+
+Test ID: T02
+Test Case: Missing or empty input
+
+Input Conditions:
+Reset   = 0
+Enable  = 1
+Input A = X
+Input B = 1
+
+Expected Behavior:
+Unknown input propagation is not specified in the supplied specification.
+
+Observed Output:
+X
+
+Simulation Tool:
+Icarus Verilog
+
+Verification Status:
+NOT SPECIFIED
+
+Note:
+This is a four-state simulation test.
